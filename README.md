@@ -2,7 +2,9 @@
 
 ## Overview
 
-This project implements a Linear Active Disturbance Rejection Controller (LADRC) for the three rotational axes of a drone:
+Examples 1-4 implements the steps described in the tutorial provided in the docs/ folder.
+
+Example 5 implements a Linear Active Disturbance Rejection Controller (LADRC) for the three rotational axes of a drone:
 
 - Roll
 - Pitch
